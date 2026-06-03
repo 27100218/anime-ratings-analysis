@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large media — host the presentation video on Drive/YouTube, link in README
+# (presentation-final.mp4 was intentionally left out of this repo)
+*.mp4
+*.mov
+
+# Datasets (if large, download separately)
+# *.csv
+
+# Secrets
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
